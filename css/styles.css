@@ -1,0 +1,40 @@
+body{
+    background-color: beige;
+}
+#contenedor-grande{
+    background-color: gray;
+    border: 2px solid green;
+    height: 340px;
+    width: 500px;
+    padding: 20px 20px 20px 20px;
+    border: 4px solid red;
+    margin-left: 30px;
+    margin-top: 50px;
+}
+.caja1{
+    background-color: aqua;
+    border: 2px solid red;
+    height:100px;
+    width: 470px;
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+.caja2{
+    background-color: aqua;
+    border: 2px solid rgb(255, 238, 0);
+    height: 100px;
+    width: 470px;
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+.caja3{
+    background-color: aqua;
+    border: 2px solid rgb(4, 220, 43);
+    height: 100px;
+    margin-bottom: auto;
+    width: 470px;
+    padding-left: 20px;
+}
+p{
+    color: blue;
+}
